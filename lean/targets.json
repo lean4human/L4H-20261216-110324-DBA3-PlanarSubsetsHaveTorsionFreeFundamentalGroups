@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-110324-DBA3-PlanarSubsetsHaveTorsionFreeFundamentalGroups",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "0ef511e7408ccd8432dd23228187adedabe3e695303f19510496c7447c4a5d6d",
+      "source": {
+        "revision": "e6042da46decce46d382371ca7795b03a47515d4",
+        "path": "README.md",
+        "sha256": "42c1f2ced3dad5aecc627956029071ebc8674690e5dee3a74c8aca905a8e9b03",
+        "authors": [
+          "Katsuya Eda",
+          "Hanspeter Fischer",
+          "Andreas Zastrow"
+        ],
+        "locator": "Open Problem Garden, node 37151, Discussion, dimension two",
+        "prior_credit": "The Garden cites Katsuya Eda. The compact case follows from Corollary 7 of Fischer and Zastrow. A null-homotopy of a power of a loop reduces the general case to a compact subset."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every $S\\subseteq\\mathbb R^2$ and every $x\\in S$, the group $\\pi_1(S,x)$ is torsion-free.",
+          "title": "Fundamental groups of planar subsets are torsion-free",
+          "value": "No compactness hypothesis on the original planar set is needed."
+        },
+        "zh": {
+          "statement": "对任意 $S\\subseteq\\mathbb R^2$ 及任意 $x\\in S$，基本群 $\\pi_1(S,x)$ 都无扭。",
+          "title": "平面子集的基本群无扭",
+          "value": "原平面子集无须紧致。"
+        }
+      }
+    }
+  }
 }
