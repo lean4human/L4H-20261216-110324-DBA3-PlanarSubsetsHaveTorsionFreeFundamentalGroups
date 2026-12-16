@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The empty and one-point subsets satisfy the claim.",
+      "clause": "problem",
+      "conclusion": "No element of the described kind exists.",
+      "definitions": "The predicate is the same as in the problem row.",
+      "dependencies": "Uses the same fundamental group notion as the other rows.",
+      "hypotheses": "No regularity is assumed on the planar subset.",
+      "nonvacuity": "Planar subsets with large fundamental groups exist.",
+      "quantifiers": "Universal over planar subsets, basepoints and elements, by negation.",
+      "scope_and_credit": "The sentence speaks of the corresponding problem.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Dimension three stays open and is a separate row.",
+      "clause": "dimension",
+      "conclusion": "The negation is asserted in this dimension only.",
+      "definitions": "The plane is the Euclidean space on two coordinates.",
+      "dependencies": "Uses the Euclidean space instance for two coordinates.",
+      "hypotheses": "Only planar subsets are covered.",
+      "nonvacuity": "The planar case is a theorem in the literature.",
+      "quantifiers": "The dimension is fixed to two in this row.",
+      "scope_and_credit": "The sentence names the plane of the corresponding problem.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The identity element is not a counterexample here.",
+      "clause": "order",
+      "conclusion": "Torsion-freeness of the group at every basepoint.",
+      "definitions": "Finite order is read as in the problem row.",
+      "dependencies": "Uses group powers and the naturals.",
+      "hypotheses": "Positive exponent and nonidentity element.",
+      "nonvacuity": "Locally free groups are the known conclusion here.",
+      "quantifiers": "Negated existential over exponents and elements.",
+      "scope_and_credit": "The sentence inherits the notion from the problem.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The claim covers noncompact planar subsets as well.",
+      "clause": "negative",
+      "conclusion": "No planar subset has torsion in its fundamental group.",
+      "definitions": "A negative answer means no witness exists.",
+      "dependencies": "Uses negation of the existence predicate.",
+      "hypotheses": "Nothing is assumed beyond the dimension being two.",
+      "nonvacuity": "The compact case is Corollary 7 of Fischer and Zastrow.",
+      "quantifiers": "The whole statement is a negated existence claim.",
+      "scope_and_credit": "Credit goes to Eda and to Fischer and Zastrow.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "0318aee042d88631634967a6ebe3df5223e113e60025d711249d96eba6d4029c",
+  "repository": "lean4human/L4H-20261216-110324-DBA3-PlanarSubsetsHaveTorsionFreeFundamentalGroups",
+  "reviewer_operation": "site-review-hcBjxnf4San13fgwnEG_z6XYTgd1c9PS6seOhn4mnPE",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The printed sentence says the corresponding problem in the plane has a negative answer. The target is the negation of the same existence predicate in dimension two, so it says that no planar subset has a nonidentity element of finite order in its fundamental group at any basepoint.",
+  "source_digest": "42c1f2ced3dad5aecc627956029071ebc8674690e5dee3a74c8aca905a8e9b03",
+  "target_id": "proposition"
+}
